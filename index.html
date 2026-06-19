@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudDrive Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <div class="app">
+    <header>
+      <h1>☁️ CloudDrive Pro</h1>
+      <p>Smart. Fast. Elegant file storage.</p>
+    </header>
+
+    <div class="card">
+      <input type="file" id="fileInput" multiple hidden>
+
+      <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+        ⬆ Upload Files
+      </button>
+
+      <div class="drop-zone" id="dropZone">
+        Drag & Drop files here
+      </div>
+
+      <div id="fileList"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
